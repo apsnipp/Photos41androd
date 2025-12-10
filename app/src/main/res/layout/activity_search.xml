@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/searchTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Search Photos"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Tag 1 type -->
+    <EditText
+        android:id="@+id/tagTypeInput1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Tag type 1 (person/location)"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/searchTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Tag 1 value -->
+    <AutoCompleteTextView
+        android:id="@+id/tagValueInput1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Tag value 1"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tagTypeInput1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- AND / OR -->
+    <Spinner
+        android:id="@+id/matchTypeSpinner"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/tagValueInput1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Tag 2 type -->
+    <EditText
+        android:id="@+id/tagTypeInput2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Tag type 2 (optional)"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/matchTypeSpinner"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Tag 2 value -->
+    <AutoCompleteTextView
+        android:id="@+id/tagValueInput2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Tag value 2 (optional)"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tagTypeInput2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <Button
+        android:id="@+id/searchButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Search"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tagValueInput2"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/searchResultsRecycler"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintTop_toBottomOf="@id/searchButton"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
